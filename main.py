@@ -120,8 +120,6 @@ def displayImages(original_matrix, reconstructed_matrix):
     axes[1].set_title('Original 8x8 Image')
     axes[1].axis('off')
 
-    # Display reconstructed matrix values underneath the image
-
     plt.tight_layout()
     plt.show()
 
